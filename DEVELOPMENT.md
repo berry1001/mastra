@@ -53,7 +53,7 @@ NODE_OPTIONS="--max-old-space-size=4096" pnpm build
   pnpm build
   ```
 
-- **Build specific package groups**:
+- **Build specific package groups** (use these when you need several related packages):
 
   ```bash
   pnpm build:packages         # All core packages
